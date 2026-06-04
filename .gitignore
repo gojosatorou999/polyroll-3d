@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+instance/
+.pytest_cache/
+history.db
+.env
+.idea/
+.vscode/
